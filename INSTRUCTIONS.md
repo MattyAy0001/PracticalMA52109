@@ -1,6 +1,6 @@
 ###
 ## MA52109: Programming for Data Science
-## Mock Practical - [25/11/2026] - University of Bath
+## Mock Practical - [04/12/2026] - University of Bath
 ## Duration: 3 hours, 12:45 pm to 15:45 pm
 ##
 ## This mock practical consists of a series of tasks (described below).
