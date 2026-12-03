@@ -2,6 +2,8 @@
 ## cluster_maker
 ## Test suite for interface.py
 ###
+## !!! DO NOT MODIFY this file manually !!!
+###
 
 import unittest
 import tempfile
