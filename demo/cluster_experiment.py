@@ -55,7 +55,7 @@ if __name__ == "__main__":
     for dispersion, run_areas in zip(dispersions, all_run_areas): # plot the individual run areas for each dispersion value with a small jitter to avoid overlap (otherwise would all be on the same x value and hard to read)
         x_positions = np.full(n_repeats, dispersion)
         jitter = np.linspace(-0.03, 0.03, n_repeats) 
-        ax.scatter(x_positions + jitter, run_areas, alpha=0.6) # scatterplot of the individual run areas with some transparency (alpha=0.6) for better visibility
+        ax.scatter(x_positions + jitter, run_areas, alpha=0.6, marker = "x") # scatterplot of the individual run areas with some transparency (alpha=0.6) for better visibility
     ax.plot(dispersions, mean_areas, color="black", marker="o", label="Mean area") # plot the mean areas as a line with markers
     
     ax.set_xlabel("Data dispersion (standard deviation)")
